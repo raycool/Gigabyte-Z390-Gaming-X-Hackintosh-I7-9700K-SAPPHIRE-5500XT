@@ -1,0 +1,14 @@
+.DS_Store
+._*
+
+# Local firmware data, diagnostics and configuration backups
+/EFI/APPLE/
+/EFI/Microsoft/
+/EFI/OC/SysReport/
+/EFI/OC/WiFi-Repair-*/
+/EFI/OC/config.plist.*
+/EFI/OC/config.plist_*
+/EFI/OC/config_*.plist
+/EFI/OC/*.bak
+/opencore-*.txt
+/nvram.plist
